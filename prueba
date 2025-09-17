@@ -1,0 +1,368 @@
+[
+    {
+        "id": "1",
+        "nombre": "Velto Urban Navy",
+        "descripcion": "Tenis estilo urbano en tono azul marino, ideales para el día a día.",
+        "precio": "999.00",
+        "imagen": "images\/Tenis1.png",
+        "tallas": [
+            {
+                "talla": "MX 22",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 22.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 23",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 23.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 24",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 24.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 25",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 25.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 26",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 26.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 27",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 27.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 28",
+                "stock": "10"
+            }
+        ]
+    },
+    {
+        "id": "2",
+        "nombre": "Velto Urban Red",
+        "descripcion": "Versión en rojo intenso del Urban, para un look atrevido.",
+        "precio": "999.00",
+        "imagen": "images\/Tenis2.jpg",
+        "tallas": [
+            {
+                "talla": "MX 22",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 22.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 23",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 23.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 24",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 24.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 25",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 25.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 26",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 26.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 27",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 27.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 28",
+                "stock": "10"
+            }
+        ]
+    },
+    {
+        "id": "3",
+        "nombre": "Velto Street Black",
+        "descripcion": "Tenis negros con suela blanca, perfectos para vestir o caminar.",
+        "precio": "1,099.00",
+        "imagen": "images\/Tenis3.jpg",
+        "tallas": [
+            {
+                "talla": "MX 22",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 22.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 23",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 23.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 24",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 24.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 25",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 25.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 26",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 26.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 27",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 27.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 28",
+                "stock": "10"
+            }
+        ]
+    },
+    {
+        "id": "4",
+        "nombre": "Velto Sport Blanco",
+        "descripcion": "Tenis deportivos blancos con líneas modernas.",
+        "precio": "899.00",
+        "imagen": "images\/Tenis4.png",
+        "tallas": [
+            {
+                "talla": "MX 22",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 22.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 23",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 23.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 24",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 24.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 25",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 25.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 26",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 26.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 27",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 27.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 28",
+                "stock": "10"
+            }
+        ]
+    },
+    {
+        "id": "5",
+        "nombre": "Velto Runner Graphite",
+        "descripcion": "Tenis gris oscuro para entrenamiento o uso diario.",
+        "precio": "950.00",
+        "imagen": "images\/Tenis5.png",
+        "tallas": [
+            {
+                "talla": "MX 22",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 22.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 23",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 23.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 24",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 24.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 25",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 25.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 26",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 26.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 27",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 27.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 28",
+                "stock": "10"
+            }
+        ]
+    },
+    {
+        "id": "6",
+        "nombre": "Velto Classic Beige",
+        "descripcion": "Modelo clásico en tono beige con diseño minimalista.",
+        "precio": "1,050.00",
+        "imagen": "images\/Tenis6.jpg",
+        "tallas": [
+            {
+                "talla": "MX 22",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 22.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 23",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 23.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 24",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 24.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 25",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 25.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 26",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 26.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 27",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 27.5",
+                "stock": "10"
+            },
+            {
+                "talla": "MX 28",
+                "stock": "10"
+            }
+        ]
+    }
+]

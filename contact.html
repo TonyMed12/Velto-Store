@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- basic -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- mobile metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="initial-scale=1, maximum-scale=1">
+    <!-- site metas -->
+    <title>Shoes</title>
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- style css -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Responsive-->
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- fevicon -->
+    <link rel="icon" href="images/fevicon.png" type="image/gif" />
+    <!-- Scrollbar Custom CSS -->
+    <link rel="stylesheet" href="css/jquery.mCustomScrollbar.min.css">
+    <!-- Tweaks for older IEs-->
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+    <!-- owl stylesheets -->
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css"
+        media="screen">
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script><![endif]-->
+    <style>
+        .input-icon {
+            position: relative;
+        }
+
+        .input-icon input {
+            padding-left: 40px;
+        }
+
+        .input-icon::before {
+            content: "\f007";
+            /* user icon */
+            font-family: FontAwesome;
+            position: absolute;
+            top: 50%;
+            left: 10px;
+            transform: translateY(-50%);
+            color: #999;
+        }
+
+        .input-icon {
+            position: relative;
+        }
+
+        .input-icon input {
+            padding-left: 35px;
+        }
+
+        .input-icon::before {
+            font-family: FontAwesome;
+            position: absolute;
+            top: 50%;
+            left: 10px;
+            transform: translateY(-50%);
+            color: #999;
+            font-size: 14px;
+        }
+
+        .input-icon:nth-child(1)::before {
+            content: "\f007";
+        }
+
+        /* usuario */
+        .input-icon:nth-child(2)::before {
+            content: "\f095";
+        }
+
+        /* teléfono */
+        .input-icon:nth-child(3)::before {
+            content: "\f0e0";
+        }
+
+        body {
+            background-color: #ffffff !important;
+        }
+
+        /* email */
+    </style>
+</head>
+<!-- body -->
+
+<body class="main-layout">
+    <!-- header section start -->
+    <div class="header_section header_main">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-3">
+                    <div class="logo"><a href="index.html"><img src="images/veltologo.png"></a></div>
+                </div>
+                <div class="col-sm-9">
+                    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                        <button class="navbar-toggler" type="button" data-toggle="collapse"
+                            data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                            <div class="navbar-nav">
+                                <a class="nav-item nav-link" href="index.html">Inicio</a>
+                                <a class="nav-item nav-link" href="collection.html">Colección</a>
+                                <a class="nav-item nav-link" href="products.html">Productos</a>
+                                <a class="nav-item nav-link" href="contact.html">Contacto</a>
+                                <a class="nav-item nav-link last" href="cart.html"><img src="images/shop_icon.png"></a>
+
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Barra roja del título -->
+    <div class="collection_text">Contáctanos</div>
+
+
+    <!-- Sección de contacto -->
+    <div class="py-5" style="background-color: #ffffff;">
+        <div class="container" style="max-width: 1140px;">
+            <div class="row align-items-center">
+                <!-- Columna izquierda: información + imagen -->
+                <div class="col-md-6 text-center mb-4 mb-md-0">
+                    <h2 class="fw-bold text-start">¿Tienes preguntas?</h2>
+                    <p class="text-secondary text-start">En Velto, estamos para ayudarte. Llena el formulario y uno
+                        de
+                        nuestros asesores te responderá pronto.</p>
+                    <img src="images/contact-side.png" alt="Atención al cliente" class="img-fluid mt-3"
+                        style="max-height: 280px;">
+                </div>
+
+                <!-- Columna derecha: formulario -->
+                <div class="col-md-6">
+                    <div class="bg-white shadow-sm p-4 rounded">
+                        <form>
+                            <!-- Nombre -->
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold text-dark">Nombre completo</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light"><i class="fa fa-user"></i></span>
+                                    <input type="text" class="form-control" placeholder="Tu nombre">
+                                </div>
+                            </div>
+                            <!-- Teléfono -->
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold text-dark">Teléfono</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light"><i class="fa fa-phone"></i></span>
+                                    <input type="text" class="form-control" placeholder="Tu número de contacto">
+                                </div>
+                            </div>
+                            <!-- Correo -->
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold text-dark">Correo electrónico</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light"><i class="fa fa-envelope"></i></span>
+                                    <input type="email" class="form-control" placeholder="ejemplo@correo.com">
+                                </div>
+                            </div>
+                            <!-- Mensaje -->
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold text-dark">Mensaje</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light"><i class="fa fa-comment"></i></span>
+                                    <textarea class="form-control" rows="4" placeholder=""></textarea>
+                                </div>
+                            </div>
+                            <!-- Botón -->
+                            <div class="text-right">
+                                <button type="submit" class="btn text-white"
+                                    style="background-color: #DC3545;">Enviar</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- section footer start -->
+    <div class="section_footer" style="background-color: #0C0116;">
+        <div class="container">
+            <!-- Parte superior del footer -->
+            <div class="mail_section">
+                <div class="row align-items-center">
+                    <div class="col-sm-6 col-lg-3">
+                        <div><a href="#"><img src="images/veltologo.png" style="max-height: 60px;"></a></div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="footer-logo">
+                            <img src="images/phone-icon.png"><span class="map_text">(+52) 443 123 4567</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="footer-logo">
+                            <img src="images/email-icon.png">
+                            <span class="map_text">contacto@velto.mx</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="social_icon">
+                            <ul>
+                                <li><a href="#"><img src="images/fb-icon.png"></a></li>
+                                <li><a href="#"><img src="images/twitter-icon.png"></a></li>
+                                <li><a href="#"><img src="images/in-icon.png"></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Parte inferior del footer -->
+            <div class="footer_section_2 mt-4">
+                <div class="row">
+                    <div class="col-sm-6 col-lg-3">
+                        <p class="dummy_text text-light text-justify">
+                            En Velto nos especializamos en tenis deportivos y casuales que combinan estilo, comodidad y
+                            alto rendimiento.
+                            Creemos en pisar fuerte y vivir ligero.
+                        </p>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <h2 class="shop_text text-light">Dirección</h2>
+                        <div class="image-icon">
+                            <img src="images/map-icon.png">
+                            <span class="pet_text text-light">Av. Tecnológico #1500, Morelia, Michoacán, México</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <h2 class="shop_text text-light">Categorías</h2>
+                        <div class="delivery_text">
+                            <ul class="text-light list-unstyled">
+                                <li>Tenis deportivos</li>
+                                <li>Tenis casuales</li>
+                                <li>Hombre</li>
+                                <li>Mujer</li>
+                                <li>Unisex</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 text-start">
+                        <h2 class="shop_text text-light">Créditos</h2>
+                        <ul class="text-light list-unstyled mb-0 ps-3">
+                            <li>José Antonio Medina Ayala</li>
+                            <li>César Enrique Díaz Maldonado</li>
+                            <li>Enrique Martínez</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Línea negra inferior que ocupa todo el ancho -->
+    <div class="copyright text-center text-light py-2" style="background-color: #000; width: 100%;">
+        &copy; 2025 Velto. Todos los derechos reservados.
+    </div>
+    <!-- section footer end -->
+
+
+
+
+    <!-- Javascript files-->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery-3.0.0.min.js"></script>
+    <script src="js/plugin.js"></script>
+    <!-- sidebar -->
+    <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+    <script src="js/custom.js"></script>
+    <!-- javascript -->
+    <script src="js/owl.carousel.js"></script>
+    <script src="https:cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $(".fancybox").fancybox({
+                openEffect: "none",
+                closeEffect: "none"
+            });
+
+
+            $('#myCarousel').carousel({
+                interval: false
+            });
+
+            //scroll slides on swipe for touch enabled devices
+
+            $("#myCarousel").on("touchstart", function (event) {
+
+                var yClick = event.originalEvent.touches[0].pageY;
+                $(this).one("touchmove", function (event) {
+
+                    var yMove = event.originalEvent.touches[0].pageY;
+                    if (Math.floor(yClick - yMove) > 1) {
+                        $(".carousel").carousel('next');
+                    }
+                    else if (Math.floor(yClick - yMove) < -1) {
+                        $(".carousel").carousel('prev');
+                    }
+                });
+                $(".carousel").on("touchend", function () {
+                    $(this).off("touchmove");
+                });
+            });
+    </script>
+</body>
+
+</html>

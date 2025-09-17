@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Compra Exitosa</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .success-section {
+            padding-top: 100px;
+            padding-bottom: 100px;
+            background-color: #ffffff;
+        }
+
+        .margenes {
+            padding-top: 110px;
+        }
+
+        .success-box {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 500px;
+            margin: 0 auto;
+            animation: fadeInUp 0.7s ease-in-out;
+        }
+
+        .success-icon {
+            font-size: 60px;
+            color: #28a745;
+            animation: pop 0.5s ease;
+        }
+
+        .success-title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .success-text {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+        .btn-success-main {
+            background-color: #28a745;
+            border: none;
+            color: white;
+            font-size: 16px;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        .btn-success-main:hover {
+            background-color: #218838;
+            color: white;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                transform: translateY(30px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes pop {
+            0% {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body class="main-layout">
+
+    <!-- Header -->
+    <div class="header_section header_main">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-3">
+                    <div class="logo"><a href="index.html"><img src="images/veltologo.png"></a></div>
+                </div>
+                <div class="col-sm-9">
+                    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                        <button class="navbar-toggler" type="button" data-toggle="collapse"
+                            data-target="#navbarNavAltMarkup">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                            <div class="navbar-nav">
+                                <a class="nav-item nav-link" href="index.html">Inicio</a>
+                                <a class="nav-item nav-link" href="collection.html">Colección</a>
+                                <a class="nav-item nav-link" href="products.html">Productos</a>
+                                <a class="nav-item nav-link" href="contact.html">Contacto</a>
+                                <a class="nav-item nav-link last" href="cart.html"><img src="images/shop_icon.png"></a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mensaje de éxito -->
+    <div class="margenes">
+        <section class="success-section">
+            <div class="container">
+                <div class="success-box">
+                    <div class="success-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h2 class="success-title">¡Gracias por tu compra!</h2>
+                    <p class="success-text">Tu pedido ha sido procesado exitosamente.</p>
+                    <a href="index.html" class="btn btn-success-main">
+                        <i class="fas fa-store"></i> Volver a la tienda
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- section footer start -->
+    <div class="section_footer" style="background-color: #0C0116;">
+        <div class="container">
+            <!-- Parte superior del footer -->
+            <div class="mail_section">
+                <div class="row align-items-center">
+                    <div class="col-sm-6 col-lg-3">
+                        <div><a href="#"><img src="images/veltologo.png" style="max-height: 60px;"></a></div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="footer-logo">
+                            <img src="images/phone-icon.png"><span class="map_text">(+52) 443 123 4567</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="footer-logo">
+                            <img src="images/email-icon.png">
+                            <span class="map_text">contacto@velto.mx</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="social_icon">
+                            <ul>
+                                <li><a href="#"><img src="images/fb-icon.png"></a></li>
+                                <li><a href="#"><img src="images/twitter-icon.png"></a></li>
+                                <li><a href="#"><img src="images/in-icon.png"></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Parte inferior del footer -->
+            <div class="footer_section_2 mt-4">
+                <div class="row">
+                    <div class="col-sm-6 col-lg-3">
+                        <p class="dummy_text text-light text-justify">
+                            En Velto nos especializamos en tenis deportivos y casuales que combinan estilo, comodidad y
+                            alto rendimiento.
+                            Creemos en pisar fuerte y vivir ligero.
+                        </p>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <h2 class="shop_text text-light">Dirección</h2>
+                        <div class="image-icon">
+                            <img src="images/map-icon.png">
+                            <span class="pet_text text-light">Av. Tecnológico #1500, Morelia, Michoacán, México</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <h2 class="shop_text text-light">Categorías</h2>
+                        <div class="delivery_text">
+                            <ul class="text-light list-unstyled">
+                                <li>Tenis deportivos</li>
+                                <li>Tenis casuales</li>
+                                <li>Hombre</li>
+                                <li>Mujer</li>
+                                <li>Unisex</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 text-start">
+                        <h2 class="shop_text text-light">Créditos</h2>
+                        <ul class="text-light list-unstyled mb-0 ps-3">
+                            <li>José Antonio Medina Ayala</li>
+                            <li>César Enrique Díaz Maldonado</li>
+                            <li>Enrique Martínez</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Línea negra inferior que ocupa todo el ancho -->
+    <div class="copyright text-center text-light py-2" style="background-color: #000; width: 100%;">
+        &copy; 2025 Velto. Todos los derechos reservados.
+    </div>
+    <!-- section footer end -->
+</body>
+
+</html>
